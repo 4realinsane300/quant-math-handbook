@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quant-math-handbook"
+version = "1.0.0"
+description = "The math behind quant trading: 12 chapters, 60 formulas, one tested Python function for each"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+keywords = ["quant", "quantitative-finance", "math", "black-scholes", "statistics", "risk", "interview"]
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Topic :: Office/Business :: Financial :: Investment"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/4realinsane300/quant-math-handbook"
+
+[tool.setuptools]
+packages = ["qmh"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
